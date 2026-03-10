@@ -1,0 +1,40 @@
+{
+  "quotes": [
+    {
+      "id": "2",
+      "author": "Feodor Dostoievski",
+      "quote": "Eram trist ca n-am pantofi, dar am intalnit pe unul care n-avea picioare."
+    },
+    {
+      "id": "3",
+      "author": "Albert Einstein",
+      "quote": "Life is like riding a bicycle. To keep your balance you must keep moving."
+    },
+    {
+      "id": "4",
+      "author": "Titu Maiorescu",
+      "quote": "Pastreaza-ti emotiile pentru lucrurile care le merita"
+    },
+    {
+      "id": "5",
+      "author": "Titu Maiorescu",
+      "quote": "Pazeste-te a doua zi dupa un succes."
+    },
+    {
+      "id": "6",
+      "author": "xxxx",
+      "quote": "Mai rarut e mai dragut."
+    },
+    {
+      "id": "7",
+      "author": "Montesquieu",
+      "quote": "Nu radeti de prosti, fiindca isi vor inchipui ca au umor."
+    },
+    {
+      "id": "8",
+      "author": "Feodor Dostoievski",
+      "quote": "Femeia vine pe lume cu o noblete innascuta."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
